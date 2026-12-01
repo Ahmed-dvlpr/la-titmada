@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="لا تتمادى: لعبة معلومات جماعية على خريطة العالم">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لا تتمادى</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<div class="beams"></div>
+<main id="landing" class="wrap">
+  <div style="height:6vh"></div>
+  <div class="logo">لا تتمادى</div>
+  <div class="tag">عِلمك سلاحك · احتل العالم بإجاباتك</div>
+  <div class="panel col">
+    <button class="gold big" id="newBtn">🎬 لعبة جديدة (هذا الجهاز شاشة العرض)</button>
+    <button class="ghost big hide" id="resumeBtn">استئناف</button>
+  </div>
+  <div class="panel">
+    <h3 class="disp" style="font-size:26px">🎙️ أنا الحكم</h3>
+    <p class="muted small">امسح رمز QR من شاشة العرض، أو اكتب الرمز المكوّن من 4 أرقام.</p>
+    <div class="row"><input id="jcode" inputmode="numeric" maxlength="4" placeholder="الرمز" class="grow" style="max-width:200px"><button class="gold" id="joinBtn">انضم كحكم</button></div>
+  </div>
+  <p class="center muted small" style="margin-top:18px">42 أرضاً · 20 فئة · <span id="nb"></span> سؤالاً في البنك حالياً</p>
+</main>
+<main id="setup" class="wrap hide"><div class="logo" style="font-size:54px">لا تتمادى</div><div class="steps" id="steps"></div><div class="panel" id="setupBody"></div></main>
+<div id="stage" class="hide">
+<div id="game">
+  <div id="topbar"><span class="lg">لا تتمادى</span><span class="pill" id="tround"></span><span class="grow"></span><span class="pill" id="tjudge"></span></div>
+  <div id="mapbox"></div>
+  <aside id="rail"></aside>
+  <div id="banner"></div>
+</div>
+<div id="ov" class="ov hide"></div>
+</div>
+<div id="judgeWrap" class="hide"><div id="judge"></div></div>
+<script type="application/json" id="mapdata">/*MAP*/</script>
+<script type="text/plain" id="bank">/*BANK*/</script>
+<script>/*QR*/</script>
+<script>/*PEER*/</script>
+<script>/*JS*/</script>
+</body>
+</html>
